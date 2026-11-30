@@ -8,6 +8,7 @@ export const sharedPageComponents: SharedLayout = {
   footer: Component.Footer({
     links: {
       GitHub: "https://github.com/barineco-lab/epistemic-foundations",
+      barineco: "https://github.com/barineco",
       "meaning-preserving-model": "https://github.com/barineco-lab/meaning-preserving-model",
       "neco-quotient": "https://github.com/barineco/neco-quotient",
       necoherence: "https://github.com/barineco/necoherence",

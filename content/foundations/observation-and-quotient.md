@@ -8,7 +8,7 @@ tags:
 
 # 観測関数族と商
 
-二つの対象が同じであるか異なるかは、対象に対してどのような観測の組を当てているかによって定まります。この関係を形式化する土台が、公開済みの [neco-quotient](https://github.com/barineco/neco-quotient) です。
+二つの対象が同じであるか異なるかは、対象に対してどのような観測の組を当てているかによって定まります。この関係を形式化する実装基盤が [neco-quotient](https://github.com/barineco/neco-quotient) です。
 
 ## 観測同値と商集合
 

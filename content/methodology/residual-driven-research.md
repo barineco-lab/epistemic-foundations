@@ -80,4 +80,4 @@ $$
 
 複数の要因が同時に変動する観測系では、どの要因の寄与によって観測値が変わったかが同じ同値類へ混ざる交絡が生じます。単一の観測で候補を完全に分けきれない場合でも、比較条件の間で着目する要因以外の測定条件を揃え、複数の観測の差分から独立した変動軸へ分解することで、候補仮説の間の識別情報量 $\Delta I$ を引き出せます。
 
-言語モデルの実証研究における具体的な対照設計 ( 生成器から独立した自然文評価、表層手がかりベースライン、階層的な層帯選択 ( nested layer selection ) 、2×2 の書式統一、一般常識評価の保持と合成副作用の同時測定 ) は、姉妹リポジトリ [barineco-lab/meaning-preserving-model](https://github.com/barineco-lab/meaning-preserving-model) の文書群に詳細を収めています。
+言語モデルの実証研究における具体的な対照設計 ( 生成器から独立した自然文評価、表層手がかりベースライン、階層的な層帯選択 ( nested layer selection ) 、2×2 の書式統一、一般常識評価の保持と合成副作用の同時測定 ) の詳細は、姉妹リポジトリ [barineco-lab/meaning-preserving-model](https://github.com/barineco-lab/meaning-preserving-model) にあります。

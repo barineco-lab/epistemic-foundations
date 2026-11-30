@@ -1,6 +1,6 @@
 ---
 title: 意味の密輸
-description: 来歴を隠した暗黙前提の混入としての意味の密輸の定義、現れる文脈、および来歴を保つ明示操作との区別
+description: 来歴を隠して暗黙前提を混入する現象と、保留・条件付き導出・明示プロファイルによる回避
 tags:
   - terms
   - meaning-smuggling

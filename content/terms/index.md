@@ -1,12 +1,10 @@
 ---
 title: 用語
-description: 本サイトの各ページを横断して参照される用語の索引
+description: 意味の密輸、既知ドメイン回帰、残余、来歴、偶然の合意、最小接地集合の定義
 tags:
   - terms
   - glossary
 ---
-
-複数のページから参照され、単独の定義と議論を持つ用語の原本ページをまとめています。
 
 ## 収録用語
 
@@ -17,7 +15,7 @@ tags:
 - [[terms/coincidental-agreement|偶然の合意]]: 結論や表層が一致しながら支持前提の交差が空になっている状態。
 - [[terms/minimal-grounding-set|最小接地集合]]: 語彙定義の循環を断ち切るために外部観測へ直接アンカーする最小語数の語集合。
 
-## 独立記事の基本概念
+## 各節で定義する基本概念
 
 - 観測関数族、観測同値、観測商、観測尺度: [[foundations/observation-and-quotient|観測関数族と商]]
 - 値写像、時間依存、破壊的上書き、デザインパターンの位置: [[computation/programming-from-values-and-time|逆から見たプログラミング]]
