@@ -23,7 +23,7 @@ tags:
 ### 1. 数理・検証の土台 ( `foundations/` )
 
 - [[foundations/sets-and-dependency-notation|集合と依存関係の最小の記法]]: 名前空間と依存関係の分離、集合と写像の二形式、積集合による記述、および前提の充足と来歴に基づく計算の概要。
-- [[foundations/observation-and-quotient|観測関数族と商]]: 観測尺度、同値類、合同性、双模倣、精密化および観測証明書の土台 ( 実装リポジトリ [barineco/neco-quotient](https://github.com/barineco/neco-quotient) との対応 ) 。
+- [[foundations/observation-and-quotient|観測関数族と商]]: 観測尺度、同値類、合同性、双模倣、精密化可能性といった保ちたい性質と、その検証結果を書き出す観測証明書の土台 ( 実装リポジトリ [barineco/neco-quotient](https://github.com/barineco/neco-quotient) との対応 ) 。
 - [[foundations/constructive-residuals|構成的四値判定と否定・残余]]: 四値判定、否定の照合範囲と単調性、および構造化入力としての残余 ( 実装リポジトリ [barineco/necoherence](https://github.com/barineco/necoherence) との対応 ) 。
 
 ### 2. 研究と識別 ( `methodology/` )
@@ -43,7 +43,7 @@ tags:
 
 ### 5. 実証との対応 ( `bridges/` )
 
-- [[bridges/meaning-preserving-model|意味保存モデル構成への接続]]: 本サイトの理論基盤と、姉妹リポジトリ [barineco-lab/meaning-preserving-model](https://github.com/barineco-lab/meaning-preserving-model) の実証設計・部品構成との対応関係。
+- [[bridges/meaning-preserving-model|意味保存モデル構成への接続]]: 本サイトの理論基盤と、姉妹リポジトリ [barineco-lab/meaning-preserving-model](https://github.com/barineco-lab/meaning-preserving-model) の実証設計・部品構成および明示商探索 [barineco-lab/neco-morph](https://github.com/barineco-lab/neco-morph) との二経路同値性。
 
 ### 6. 用語 ( `terms/` )
 

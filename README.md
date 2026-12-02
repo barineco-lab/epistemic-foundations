@@ -6,8 +6,9 @@
 
 以下の数理・検証ライブラリと言語モデル実証リポジトリに共通する理論および方法論の土台です。
 
-- [barineco/neco-quotient](https://github.com/barineco/neco-quotient): 観測関数族、商、合同、双模倣および証明書の実装
+- [barineco/neco-quotient](https://github.com/barineco/neco-quotient): 観測関数族、商、合同、双模倣の形式化と、それらを書き出して照合する証明書の実装
 - [barineco/necoherence](https://github.com/barineco/necoherence): 構成的証明、四値判定および残余の検証基盤
+- [barineco-lab/neco-morph](https://github.com/barineco-lab/neco-morph): 推論表現の明示商探索と還元基盤 ( 姉妹リポジトリ )
 - [barineco-lab/meaning-preserving-model](https://github.com/barineco-lab/meaning-preserving-model): 本サイトの理論に基づく言語モデル構成、ツールキットおよび実証記録 ( 姉妹リポジトリ )
 
 ## リポジトリの構成
