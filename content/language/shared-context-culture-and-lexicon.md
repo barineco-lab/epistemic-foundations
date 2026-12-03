@@ -84,3 +84,8 @@ $$
 共有前提が不足している場面では、入力が指定していない意味を未指定のまま保持し、[[foundations/constructive-residuals|構成的四値判定と否定・残余]] で定めた [[terms/residual|残余]] として判定や質問へ接続することが、情報の由来を失わずに意味を保存する鍵です。欠落した前提を来歴なしに埋める [[terms/meaning-smuggling|意味の密輸]] や [[terms/known-domain-regression|既知ドメイン回帰]] を避けつつ、保留・質問・条件付き導出・明示プロファイルの下での動作を使い分ける基準は [[terms/meaning-smuggling|意味の密輸]] にまとめています。
 
 前提不足に対する保留、記述と矛盾する誤前提の指摘、明示的な前提差し替えによる反実仮想、およびプロファイル指定の下での条件付き推論は、いずれも観測射影としての言語観と [[terms/provenance|来歴]] 保存の原理から直接に導かれる同一の構造の現れです。
+
+## 関連項目
+
+- [[language/jagged-knowledge-and-frame-competition|多義解釈と不均一な知識]]
+- [[bridges/meaning-preserving-model|意味保存モデル構成への接続]]

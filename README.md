@@ -8,6 +8,7 @@
 
 - [barineco/neco-quotient](https://github.com/barineco/neco-quotient): 観測関数族、商、合同、双模倣の形式化と、それらを書き出して照合する証明書の実装
 - [barineco/necoherence](https://github.com/barineco/necoherence): 構成的証明、四値判定および残余の検証基盤
+- [barineco/neco-atproto](https://github.com/barineco/neco-atproto): 上記二基盤の上でゴール・レシピ合成と五言語 SDK を提供する AT Protocol 実装
 - [barineco-lab/neco-morph](https://github.com/barineco-lab/neco-morph): 推論表現の明示商探索と還元基盤 ( 姉妹リポジトリ )
 - [barineco-lab/meaning-preserving-model](https://github.com/barineco-lab/meaning-preserving-model): 本サイトの理論に基づく言語モデル構成、ツールキットおよび実証記録 ( 姉妹リポジトリ )
 
@@ -18,9 +19,10 @@
 - 数理・検証の土台 ( `content/foundations/` ) : 集合と依存関係の最小の記法、観測商、構成的四値判定、否定の照合範囲と単調性
 - 研究と識別 ( `content/methodology/` ) : 構成的導出の単調拡張、残余と識別情報量、識別実験と意味の構築における同型性
 - 計算とプログラミング ( `content/computation/` ) : 値写像、時間依存、破壊的上書き、フラグによる状態の膨張、およびデザインパターンの論理上の位置
-- 自然言語と暗黙の前提 ( `content/language/` ) : 観測射影、言語横断の強制軸、暗黙の前提と相互誤解、共有前提・文化・語彙と外部接地
-- 実証との対応 ( `content/bridges/` ) : 姉妹リポジトリとの対応関係
+- 自然言語と暗黙の前提 ( `content/language/` ) : 観測射影、言語横断の強制軸、暗黙の前提と相互誤解、多義解釈と不均一な知識、共有前提・文化・語彙と外部接地
+- 実証との対応 ( `content/bridges/` ) : 強化学習の報酬ハックと規範逸脱の構造、および姉妹リポジトリとの対応関係
 - 用語 ( `content/terms/` ) : サイト全体で使われる語の定義
+- 機械検証の Lean 4 形式化 ( `lean/` ) : 四層包含、アンジャッシュ型すれ違い、9.9 と 9.11 の多義解釈、および報酬ハック・権限来歴・自己監査の独立した Lean 4 機械検証 ( 外部依存なし・`sorry` なし )
 - サイト設定 ( `quartz.config.ts`, `quartz.layout.ts` ) : サイトの構成と画面配置の設定
 
 ## ローカルでのプレビュー

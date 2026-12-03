@@ -1,0 +1,7 @@
+name = "EpistemicFoundations"
+version = "0.1.0"
+defaultTargets = ["EpistemicFoundations"]
+
+[[lean_lib]]
+name = "EpistemicFoundations"
+globs = ["EpistemicFoundations", "EpistemicFoundations.+"]

@@ -10,6 +10,7 @@ export const sharedPageComponents: SharedLayout = {
       GitHub: "https://github.com/barineco-lab/epistemic-foundations",
       barineco: "https://github.com/barineco",
       "meaning-preserving-model": "https://github.com/barineco-lab/meaning-preserving-model",
+      "neco-atproto": "https://github.com/barineco/neco-atproto",
       "neco-morph": "https://github.com/barineco-lab/neco-morph",
       "neco-quotient": "https://github.com/barineco/neco-quotient",
       necoherence: "https://github.com/barineco/necoherence",

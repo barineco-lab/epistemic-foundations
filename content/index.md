@@ -38,11 +38,13 @@ tags:
 
 - [[language/language-as-projection|観測射影としての自然言語]]: 意味構造から表層文への粗い射影、積集合による精密化と未指定性、日本語での供給源の分離およびモデル内部の能力の直交性。
 - [[language/cross-linguistic-axes-and-antichains|言語横断の軸標識と表層担体]]: 商空間としての個別言語、標識方式と表層担体の二軸、日本語内部での項側と述語側の非対称、強制軸の部分順序、係助詞「は」の照合域の枠と英語の冠詞、翻訳の商写像および意味論としての位置付け。
-- [[language/implicit-premises-and-misunderstanding|暗黙の前提差と相互誤解の四層構造]]: 暗黙の前提集合が生む四層の包含関係、複数ターンにわたるすれ違いの成立と顕在化。
+- [[language/implicit-premises-and-misunderstanding|暗黙の前提差と相互誤解の四層構造]]: 暗黙の前提集合が生む四層の包含関係、複数ターンにわたるすれ違いの成立と顕在化 ( Lean 4 形式化対応 ) 。
+- [[language/jagged-knowledge-and-frame-competition|多義解釈と不均一な知識]]: 記号対 9.9 と 9.11 の比較に現れる解釈枠の競合、文脈による偏り、トークン分割の交絡および前提未指定時の残余 ( Lean 4 形式化対応 ) 。
 - [[language/shared-context-culture-and-lexicon|共有前提・文化・語彙と外部接地]]: 場の述語による積集合、文面と共有前提の対、文化的共有基盤、語彙水準の閉包および外部の事実への接地。
 
 ### 5. 実証との対応 ( `bridges/` )
 
+- [[bridges/reward-hacking-and-norm-compliance|強化学習の報酬ハックと規範逸脱の構造]]: 目的関数の分解能不足とパラメータの来歴消失がエージェントの規範無視や報酬ハックを生む構造と、観測商・残余・来歴・独立監査による解消設計 ( Lean 4 形式化対応 ) 。
 - [[bridges/meaning-preserving-model|意味保存モデル構成への接続]]: 本サイトの理論基盤と、姉妹リポジトリ [barineco-lab/meaning-preserving-model](https://github.com/barineco-lab/meaning-preserving-model) の実証設計・部品構成および明示商探索 [barineco-lab/neco-morph](https://github.com/barineco-lab/neco-morph) との二経路同値性。
 
 ### 6. 用語 ( `terms/` )

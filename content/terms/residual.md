@@ -23,7 +23,6 @@ tags:
 
 ## 関連項目
 
-- [[foundations/observation-and-quotient|観測関数族と商]]
-- [[foundations/constructive-residuals|構成的四値判定と否定・残余]]
-- [[methodology/residual-driven-research|残余駆動の研究・識別方法論]]
-- [[terms/meaning-smuggling|意味の密輸]]
+- [[language/jagged-knowledge-and-frame-competition|多義解釈と不均一な知識]]
+- [[bridges/reward-hacking-and-norm-compliance|強化学習の報酬ハックと規範逸脱の構造]]
+- [[bridges/meaning-preserving-model|意味保存モデル構成への接続]]

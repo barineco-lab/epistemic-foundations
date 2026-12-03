@@ -29,6 +29,5 @@ $$
 
 ## 関連項目
 
-- [[language/implicit-premises-and-misunderstanding|暗黙の前提差と相互誤解の四層構造]]
-- [[terms/provenance|来歴]]
 - [[foundations/observation-and-quotient|観測関数族と商]]
+- [[language/shared-context-culture-and-lexicon|共有前提・文化・語彙と外部接地]]

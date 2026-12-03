@@ -58,10 +58,47 @@ $$
 D = \min \{\, k \mid \mathrm{Surface}(W_1, u_k) \cap \mathrm{Surface}(W_2, u_k) = \emptyset \,\}
 $$
 
-第 6 ターンに、自転車を想定している側が「じゃあ火曜日にそのまま乗って帰れるね」と述べ、腕時計を想定している側が「え、腕につけるだけだよ？」と返した瞬間、乗り物と装身具が排他であることから両者の想定可能な意味集合の交差が初めて空になり、潜在していた前提の差 $F_1 \neq F_2$ が表層の破綻 ( 観測上の残余 ) として顕在化します。一方、左右双方の前提と来歴を同時に見渡せる観測者 ( 舞台の観客に相当する立場 ) にとっては、第 1 ターンの時点から「同一の表層発話 $s_1$ へ到達する互いに排他的な二つの導出経路」が同時に観測されています。
+第 6 ターンに、自転車を想定している側が「じゃあ火曜日にそのまま乗って帰れるね」と述べ、腕時計を想定している側が「え、腕につけるだけだよ？」と返した瞬間、乗り物と装身具が排他であることから両者の想定可能な意味集合の交差が初めて空になり、潜在していた前提の差 $F_1 \neq F_2$ が表層の破綻 ( 観測上の [[terms/residual|残余]] ) として顕在化します。一方、左右双方の前提と来歴を同時に見渡せる観測者 ( 舞台の観客に相当する立場 ) にとっては、第 1 ターンの時点から「同一の表層発話 $s_1$ へ到達する互いに排他的な二つの導出経路」が同時に観測されています。
 
 ## 観測商からの帰結
 
 - 表層一致と前提共有の分離: 自然言語の表層発話は前提の差を潰す粗い商写像であり、文面の一致 $s \in \mathrm{Surface}(W_1, u) \cap \mathrm{Surface}(W_2, u)$ は共有前提に支えられた合意 $L_0$ とは別の関係になる。
 - 相互誤解の構造的定義: 誤解とは、発話者が射影の際に落とした前提と受け手が解釈の際に補った前提が食い違っているにもかかわらず、途中の観測尺度ではその差が表層へ現れていない状態として厳密に定義できる。
 - 共有前提の必要性: 受け手が発話者の意図した意味を取り出すには、文面の外側にある共有前提、文脈および文化的基盤が双方の閉包へ組み込まれていることが必要条件になる。
+
+## Lean 4 形式化との対応
+
+本ページの四層包含関係、偶然の合意、および複数ターンのすれ違い ( アンジャッシュ型の修理コント ) は、外部依存なしの Lean 4 モジュール ( [FourBands.lean](https://github.com/barineco-lab/epistemic-foundations/blob/main/lean/EpistemicFoundations/FourBands.lean) ・ [Misunderstanding.lean](https://github.com/barineco-lab/epistemic-foundations/blob/main/lean/EpistemicFoundations/Misunderstanding.lean) ) で機械検証しています。
+
+### 四層包含定理
+
+任意の単調閉包作用素に対する四層の包含列 $L_0 \subseteq L_1 \subseteq U_1 \subseteq U_0$ を定理 `four_band_inclusion` として証明しています。
+
+### 偶然の合意と潜在乖離
+
+空集合から何も導かれない閉包 ( $\mathrm{Cl}(\emptyset) = \emptyset$ ) のもとで、初期前提が非交差な偶然の合意は共有根拠 $L_0$ に入らず潜在乖離 $L_1 \setminus L_0$ へ属する性質を証明しています。
+
+$$
+\mathrm{Cl}(\emptyset) = \emptyset \;\land\; F_1 \cap F_2 = \emptyset \;\land\; p \in L_1 \implies p \in L_1 \setminus L_0
+$$
+
+- 一般定理: `coincidental_agreement_in_latent_gap`
+- 修理コントにおける具体証人: `coincidental_agreement_witness`
+
+### 複数ターンにわたるすれ違いと最小破綻ターン
+
+自転車修理と腕時計修理の二世界について、第 1〜5 ターンでの表層発話の両立、第 6 ターンでの最小破綻 $D = 6$、および複数ターン連続の表層一致から前提世界の一致が導かれない性質を証明しています。
+
+$$
+(\forall k < 6,\; \mathrm{Overlap}(W_1, W_2, k)) \;\not\Rightarrow\; W_1 = W_2
+$$
+
+- 第 1〜5 ターンの両立: `unjash_turns_1_to_5_compatible`
+- 第 6 ターンの非交差と最小破綻: `unjash_turn_6_disjoint`, `unjash_breakdown_at_turn_6`
+- 表層一致と前提一致の非同値: `unjash_surface_agreement_does_not_imply_premise_agreement`
+
+## 関連項目
+
+- [[language/jagged-knowledge-and-frame-competition|多義解釈と不均一な知識]]
+- [[language/shared-context-culture-and-lexicon|共有前提・文化・語彙と外部接地]]
+- [[foundations/observation-and-quotient|観測関数族と商]]
