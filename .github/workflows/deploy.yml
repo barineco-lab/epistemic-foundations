@@ -43,6 +43,8 @@ jobs:
       - name: Build Quartz site
         working-directory: quartz-engine
         run: npx quartz build
+      - name: Copy llms.txt to published site root
+        run: cp site-src/llms.txt quartz-engine/public/llms.txt
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:

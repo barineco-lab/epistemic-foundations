@@ -68,15 +68,15 @@ $$
 
 ## Lean 4 形式化との対応
 
-本ページの四層包含関係、偶然の合意、および複数ターンのすれ違い ( アンジャッシュ型の修理コント ) は、外部依存なしの Lean 4 モジュール ( [FourBands.lean](https://github.com/barineco-lab/epistemic-foundations/blob/main/lean/EpistemicFoundations/FourBands.lean) ・ [Misunderstanding.lean](https://github.com/barineco-lab/epistemic-foundations/blob/main/lean/EpistemicFoundations/Misunderstanding.lean) ) で機械検証しています。
+本ページの四層包含関係、偶然の合意、および複数ターンのすれ違い ( アンジャッシュ型の修理コント ) は、外部依存なしの Lean 4 モジュール ( [FourBands.lean](https://github.com/barineco-lab/epistemic-foundations/blob/main/lean/EpistemicFoundations/FourBands.lean) ・ [Misunderstanding.lean](https://github.com/barineco-lab/epistemic-foundations/blob/main/lean/EpistemicFoundations/Misunderstanding.lean) ) で機械検証されています。
 
 ### 四層包含定理
 
-任意の単調閉包作用素に対する四層の包含列 $L_0 \subseteq L_1 \subseteq U_1 \subseteq U_0$ を定理 `four_band_inclusion` として証明しています。
+任意の単調閉包作用素に対する四層の包含列 $L_0 \subseteq L_1 \subseteq U_1 \subseteq U_0$ は、定理 `four_band_inclusion` によって証明されています。
 
 ### 偶然の合意と潜在乖離
 
-空集合から何も導かれない閉包 ( $\mathrm{Cl}(\emptyset) = \emptyset$ ) のもとで、初期前提が非交差な偶然の合意は共有根拠 $L_0$ に入らず潜在乖離 $L_1 \setminus L_0$ へ属する性質を証明しています。
+空集合から何も導かれない閉包 ( $\mathrm{Cl}(\emptyset) = \emptyset$ ) のもとで、初期前提が非交差な偶然の合意は共有根拠 $L_0$ に入らず潜在乖離 $L_1 \setminus L_0$ へ属する性質が次の定理で証明されています。
 
 $$
 \mathrm{Cl}(\emptyset) = \emptyset \;\land\; F_1 \cap F_2 = \emptyset \;\land\; p \in L_1 \implies p \in L_1 \setminus L_0
@@ -87,7 +87,7 @@ $$
 
 ### 複数ターンにわたるすれ違いと最小破綻ターン
 
-自転車修理と腕時計修理の二世界について、第 1〜5 ターンでの表層発話の両立、第 6 ターンでの最小破綻 $D = 6$、および複数ターン連続の表層一致から前提世界の一致が導かれない性質を証明しています。
+自転車修理と腕時計修理の二世界について、第 1〜5 ターンでの表層発話の両立、第 6 ターンでの最小破綻 $D = 6$、および複数ターン連続の表層一致から前提世界の一致が導かれない性質が次の定理で証明されています。
 
 $$
 (\forall k < 6,\; \mathrm{Overlap}(W_1, W_2, k)) \;\not\Rightarrow\; W_1 = W_2

@@ -1,6 +1,6 @@
 ---
 title: 用語
-description: 意味の密輸、既知ドメイン回帰、残余、来歴、偶然の合意、最小接地集合の定義
+description: サイト全体で共通して参照する主要用語の定義一覧
 tags:
   - terms
   - glossary
@@ -13,6 +13,7 @@ tags:
 - [[terms/residual|残余]]: 現在の前提と観測尺度では切り分けきれない区別を構造ごと保持した正の情報。
 - [[terms/provenance|来歴]]: 事実、前提、導出結果の由来を追跡可能にする情報。
 - [[terms/coincidental-agreement|偶然の合意]]: 結論や表層が一致しながら支持前提の交差が空になっている状態。
+- [[terms/observation-certificate|観測証明書]]: 観測同値や精密化の検証条件、射影ダイジェストおよび残余を再照合可能に記録する成果物。
 - [[terms/minimal-grounding-set|最小接地集合]]: 語彙定義の循環を断ち切るために外部観測へ直接アンカーする最小語数の語集合。
 
 ## 各節で定義する基本概念
