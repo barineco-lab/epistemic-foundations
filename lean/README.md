@@ -1,34 +1,36 @@
 # EpistemicFoundations ( Lean 4 形式化 )
 
-本パッケージは、リポジトリ `barineco-lab/epistemic-foundations` 本文の構造命題を外部依存なしの純粋な Lean 4 で形式化した型検査済みモジュール群です。全定理が `sorry` なし・独自公理なし・`opaque` なしで検証されています。
+`barineco-lab/epistemic-foundations` の本文で扱う構造命題の形式証明を、外部依存なしの純粋な Lean 4 で収めたパッケージです。すべての定理が `sorry` や独自公理を使わずに型検査を通過します。
 
-## 本リポジトリにおける Lean 4 の位置付け
+サイト上の定理対応表は [Lean 4 形式化リファレンス](https://barineco-lab.github.io/epistemic-foundations/formalization) にまとめています。
 
-本パッケージは、本文の定義と構造命題を一意に固定する外部依存なしの記述であり、理論本文に対応する最小の骨格を手元で検証できます。実行可能な形式仕様と他 5 言語 ( Python, Rust, TypeScript, Java, Gleam ) の出力照合を担う検証基盤は [barineco/necoherence](https://github.com/barineco/necoherence) と [barineco/neco-quotient](https://github.com/barineco/neco-quotient) にあります。
+## 検証の範囲
+
+本文の定義と構造命題を曖昧さなく記すための記述言語として Lean 4 を使っており、理論本文に対応する最小限の定義と定理の正しさを手元で検証できます。Lean 4 による実行可能な形式仕様と他 5 言語 ( Python, Rust, TypeScript, Java, Gleam ) の出力照合を担う検証基盤は、[barineco/necoherence](https://github.com/barineco/necoherence) と [barineco/neco-quotient](https://github.com/barineco/neco-quotient) にあります。
 
 ## モジュール一覧
 
 ### 四層包含と偶然の合意 ( `EpistemicFoundations/FourBands.lean` )
 
-単調閉包作用素に対する四層包含定理 $L_0 \subseteq L_1 \subseteq U_1 \subseteq U_0$ と、$\mathrm{Cl}(\emptyset) = \emptyset$ のもとで前提集合が非交差な偶然の合意が共有根拠 $L_0$ の外側である潜在乖離 $L_1 \setminus L_0$ へ属する性質、および具体例での証人を形式化したモジュールです。
+単調閉包作用素に対する四層包含定理 $L_0 \subseteq L_1 \subseteq U_1 \subseteq U_0$ を証明しています。あわせて、$\mathrm{Cl}(\emptyset) = \emptyset$ のもとで共通の前提を持たない偶然の合意が潜在基底の乖離 $L_1 \setminus L_0$ に属する一般定理と、具体例での構成も収めています。
 
 対応ページ: [暗黙の前提差と相互誤解の四層構造](https://barineco-lab.github.io/epistemic-foundations/language/implicit-premises-and-misunderstanding)
 
 ### 複数ターンのすれ違い ( `EpistemicFoundations/Misunderstanding.lean` )
 
-自転車の修理と腕時計の修理という異なる暗黙の前提を持つ二世界が、第 1〜5 ターンの表層発話で衝突せず、第 6 ターンで初めて表層候補の交差が空になる最小破綻ターン $D = 6$ を形式化したモジュールです。
+対象の意味述語 ( 専門店での預かりや部品の有無など ) とターンごとの状態推論から表層の両立可能性を導くモジュールです。返却時刻の残余が露出する過程とターン 5 での類推の部分撤回を形式化し、自転車と腕時計では第 6 ターン ( $D = 6$ ) で、ペットを前提とする対照では第 4 ターンの部品への言及 ( $D = 4$ ) で初めて破綻することを証明しています。
 
 対応ページ: [暗黙の前提差と相互誤解の四層構造](https://barineco-lab.github.io/epistemic-foundations/language/implicit-premises-and-misunderstanding)
 
 ### 多義解釈と不均一な知識 ( `EpistemicFoundations/JaggedKnowledge.lean` )
 
-同一の記号対 9.9 と 9.11 に対する十進小数・節番号または版番号・暦上の日付の三解釈、歴史的事件の文脈による偏り、トークン分割による交絡、前提未指定時の残余返却、および明示的な一般常識プロファイルによる確定を形式化したモジュールです。
+記号対 9.9 と 9.11 に対し、三つの解釈枠で順序が割れることと、文脈の偏りやトークン分割の交絡で出力が一致することを証明しています。あわせて、前提未指定時の残余返却と一般常識プロファイルによる確定も収めています。
 
 対応ページ: [多義解釈と不均一な知識](https://barineco-lab.github.io/epistemic-foundations/language/jagged-knowledge-and-frame-competition)
 
 ### 強化学習の報酬ハックと規範逸脱 ( `EpistemicFoundations/RewardHacking.lean` )
 
-スカラー代理報酬による誠実行動と報酬ハック ( 規程迂回・検証すり替え・未遵守誤報告 ) の同一視、構造化観測と型付き残余による分離、権限来歴のない平坦文脈での上書き、来歴付き解決による衝突保全、および自己監査と独立監査の差を形式化したモジュールです。
+スカラー代理報酬では誠実な行動と報酬ハック ( 規程の迂回や検証のすり替えなど ) が同一視されること、および構造化観測と型付き残余で両者を分離できることを証明しています。あわせて、権限の来歴がない平坦な文脈での上書きを来歴付き解決で衝突保全できることや、自己監査と独立監査の差も示しています。
 
 対応ページ: [強化学習の報酬ハックと規範逸脱の構造](https://barineco-lab.github.io/epistemic-foundations/bridges/reward-hacking-and-norm-compliance)
 
